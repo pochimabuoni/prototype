@@ -4,8 +4,8 @@ import { NEIGHBORHOOD_SLUGS, VENUE_NEIGHBORHOOD_SLUGS, neighborhoodsByBorough } 
 import { neighborhoodSchema, venueNeighborhoodSchema } from "@/lib/validation/common";
 
 describe("city guide data", () => {
-  it("has all 47 clubs and 55 hotels from the directory, each in a known group", () => {
-    expect(PRIVATE_CLUBS).toHaveLength(47);
+  it("has the 47 clubs and 55 hotels from the directory, plus Reserve Padel, each in a known group", () => {
+    expect(PRIVATE_CLUBS).toHaveLength(48);
     expect(HOTELS).toHaveLength(55);
     const groups = new Set(CLUB_GROUPS.map((g) => g.value));
     const tiers = new Set(HOTEL_TIERS.map((t) => t.value));
