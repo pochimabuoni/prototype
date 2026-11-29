@@ -27,3 +27,18 @@ describe("venue areas", () => {
     expect(slugs.sort()).toEqual([...NEIGHBORHOOD_SLUGS].sort());
   });
 });
+
+describe("restaurants", () => {
+  it("lists each restaurant once, at $$$ or above, with a known cuisine and setting", async () => {
+    const { CUISINES, RESTAURANTS, SETTINGS } = await import("@/lib/domain/restaurants");
+    const names = RESTAURANTS.map((r) => r.name);
+    expect(new Set(names).size).toBe(names.length);
+    const cuisines = new Set(CUISINES.map((c) => c.value));
+    const settings = new Set(SETTINGS.map((s) => s.value));
+    for (const r of RESTAURANTS) {
+      expect(r.price).toBeGreaterThanOrEqual(3);
+      expect(cuisines.has(r.cuisine)).toBe(true);
+      expect(settings.has(r.setting)).toBe(true);
+    }
+  });
+});

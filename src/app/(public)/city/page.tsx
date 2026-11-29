@@ -4,11 +4,13 @@ import { ArrowRight } from "lucide-react";
 import { PageIntro } from "@/components/site/page-intro";
 import { Badge } from "@/components/ui/badge";
 import { CITY_GUIDE_DISCLAIMER, CLUB_GROUPS, HOTELS, HOTEL_TIERS, PRIVATE_CLUBS } from "@/lib/domain/city-guide";
+import { RESTAURANTS } from "@/lib/domain/restaurants";
+import { RestaurantGuide } from "@/components/city/restaurant-guide";
 
 export const metadata: Metadata = {
   title: "The City",
   description:
-    "A guide to New York's athletic and private members' clubs and its finest hotels, for members and the guests they bring to play.",
+    "A guide to New York's athletic and private members' clubs, its finest restaurants and hotels, for members and the guests they bring to play.",
   alternates: { canonical: "/city" },
 };
 
@@ -21,7 +23,7 @@ export default function CityGuidePage() {
         lede={
           <p>
             Sport in New York runs through its clubs and hotels as much as its parks. Here are the private members&apos; clubs,
-            athletic clubs and hotels our members mention most, for reference when you host a partner or welcome a visiting player.
+            athletic clubs, restaurants and hotels our members mention most, for reference when you host a partner or welcome a visiting player.
           </p>
         }
       />
@@ -31,6 +33,11 @@ export default function CityGuidePage() {
           <li>
             <a href="#clubs" className="inline-flex h-9 items-center border border-ink bg-ink px-4 text-[0.75rem] uppercase tracking-[0.14em] text-paper">
               Private clubs · {PRIVATE_CLUBS.length}
+            </a>
+          </li>
+          <li>
+            <a href="#restaurants" className="inline-flex h-9 items-center border border-border px-4 text-[0.75rem] uppercase tracking-[0.14em] text-graphite hover:border-stone">
+              Restaurants · {RESTAURANTS.length}
             </a>
           </li>
           <li>
@@ -96,9 +103,23 @@ export default function CityGuidePage() {
         </div>
       </section>
 
-      <section id="hotels" aria-labelledby="hotels-title" className="scroll-mt-24 border-t border-border bg-ivory">
+      <section id="restaurants" aria-labelledby="restaurants-title" className="scroll-mt-24 border-t border-border bg-ivory">
         <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 md:py-20">
           <p className="eyebrow">Part two</p>
+          <h2 id="restaurants-title" className="mt-4 font-serif text-4xl sm:text-5xl">Restaurants</h2>
+          <p className="mt-4 max-w-2xl text-muted-foreground">
+            Manhattan&apos;s $$$ and $$$$ tables, from omakase counters to grand dining rooms. Filter by the kind of evening you want, the
+            cuisine, the part of town or the price. $$$ is roughly $75 to $150 a person before wine; $$$$ is more.
+          </p>
+          <div className="mt-10">
+            <RestaurantGuide />
+          </div>
+        </div>
+      </section>
+
+      <section id="hotels" aria-labelledby="hotels-title" className="scroll-mt-24 border-t border-border">
+        <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 md:py-20">
+          <p className="eyebrow">Part three</p>
           <h2 id="hotels-title" className="mt-4 font-serif text-4xl sm:text-5xl">Hotels</h2>
           <p className="mt-4 max-w-2xl text-muted-foreground">
             Fifty-five hotels for visiting players and guests, ranked by prestige, service and facilities. The ranking is our own and

@@ -151,5 +151,5 @@ export const HOTELS: Hotel[] = [
 ];
 
 export const CITY_GUIDE_DISCLAIMER =
-  "Pochi Ma Buoni is not affiliated with these clubs or hotels and cannot arrange membership, access or bookings. Details come from public sources and can change, so confirm them directly. Many private clubs admit members and their guests only.";
+  "Pochi Ma Buoni is not affiliated with these clubs, restaurants or hotels and cannot arrange membership, access or bookings. Details come from public sources and can change, so confirm them directly. Many private clubs admit members and their guests only.";
 
