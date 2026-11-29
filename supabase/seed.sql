@@ -152,7 +152,7 @@ insert into public.venues (slug, name, neighborhood, location, description, acce
    'Private racquet club with indoor and outdoor tennis courts and padel courts.', 'PAID_OR_MEMBERSHIP',
    'Court fees or club membership. Book directly with the club.', true, false, 'https://www.sportimeny.com', 30),
   ('reserve-padel-hudson-yards', 'Reserve Padel Hudson Yards', 'hudson-yards', '360 Tenth Avenue',
-   'Three glass-walled outdoor padel courts by the High Line, from the club that brought padel to Manhattan.', 'PAID_OR_MEMBERSHIP',
+   'Three glass-walled outdoor padel courts near the High Line.', 'PAID_OR_MEMBERSHIP',
    'Book and pay per court online.', false, false, 'https://www.reservepadel.com', 35),
   ('reserve-padel-upper-east-side', 'Reserve Padel Upper East Side', 'upper-east-side', 'York Avenue, Upper East Side',
    'Members'' club with two indoor courts under high ceilings, plus a gym, lap pool, cold plunges and a lounge.', 'PAID_OR_MEMBERSHIP',
